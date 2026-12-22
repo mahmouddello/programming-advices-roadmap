@@ -1,3 +1,4 @@
 <Solution>
-  <Project Path="01 - Boxing and Unboxing/01 - Boxing and Unboxing.csproj" />
+  <Project Path="01 - Boxing and Unboxing/01 - Boxing and Unboxing.csproj" Id="c742e652-d5c4-4bee-a034-28f3eff2d683" />
+  <Project Path="02 - Collections/02 - Collections.csproj" Id="768ccb95-2510-4327-abfa-23660164ebc6" />
 </Solution>
