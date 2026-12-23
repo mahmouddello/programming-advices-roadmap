@@ -33,7 +33,7 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <PropertyGroup>
-    <StartupObject>_02___Collections.List_in_C_._11___WorkingWithListOfCustomObjects</StartupObject>
+    <StartupObject>_02___Collections.HashTable._01_WorkingWithHashtable</StartupObject>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="System" />
@@ -46,6 +46,7 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Hashtable\01 - WorkingWithHashtable.cs" />
     <Compile Include="List in C#\10 - Contains_Exists_Find_FindAll_Any_WithListOfString.cs" />
     <Compile Include="List in C#\06 - AggregateListWithLINQ.cs" />
     <Compile Include="List in C#\01 - IntroductionToList.cs" />
