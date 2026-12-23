@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using System.Linq;
 
-namespace _02___Collections
+namespace _02___Collections.List_in_C_
 {
     internal class _06___AggregateListWithLINQ
     {

@@ -33,7 +33,7 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <PropertyGroup>
-    <StartupObject>_02___Collections._06___AggregateListWithLINQ</StartupObject>
+    <StartupObject>_02___Collections.List_in_C_._11___WorkingWithListOfCustomObjects</StartupObject>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="System" />
@@ -46,11 +46,18 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="List in C#\10 - Contains_Exists_Find_FindAll_Any_WithListOfString.cs" />
     <Compile Include="List in C#\06 - AggregateListWithLINQ.cs" />
     <Compile Include="List in C#\01 - IntroductionToList.cs" />
     <Compile Include="List in C#\03 - InsertElementsIntoList.cs" />
     <Compile Include="List in C#\04 - RemoveElements.cs" />
     <Compile Include="List in C#\05 - LoopThroughList.cs" />
+    <Compile Include="List in C#\07 - FilteringListDataWithLINQ.cs" />
+    <Compile Include="List in C#\08 - SortingListMethods.cs" />
+    <Compile Include="List in C#\09 - Contains_Exists_Find_FindAll_Any_WithListOfInt.cs" />
+    <Compile Include="List in C#\11 - WorkingWithListOfCustomObjects.cs" />
+    <Compile Include="List in C#\12 - ConvertListToArray.cs" />
+    <Compile Include="List in C#\13 - ConvertArrayToList.cs" />
     <Compile Include="List in C#\ArrayList_VS_GenericList.cs" />
     <Compile Include="List in C#\02 - WorkingWithList.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
