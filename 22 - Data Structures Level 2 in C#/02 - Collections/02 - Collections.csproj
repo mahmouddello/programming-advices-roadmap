@@ -33,7 +33,7 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <PropertyGroup>
-    <StartupObject>_02___Collections.HashTable._01_WorkingWithHashtable</StartupObject>
+    <StartupObject>_02___Collections.Dictionary._04_AdvancedLINQ_WithDictionary</StartupObject>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="System" />
@@ -46,6 +46,10 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="Dictionary\01_WorkingWithDictionary.cs" />
+    <Compile Include="Dictionary\02_TryGetValueDectionary.cs" />
+    <Compile Include="Dictionary\03_DictionaryOperationsWithLINQ.cs" />
+    <Compile Include="Dictionary\04_AdvancedLINQ_WithDictionary.cs" />
     <Compile Include="Hashtable\01 - WorkingWithHashtable.cs" />
     <Compile Include="List in C#\10 - Contains_Exists_Find_FindAll_Any_WithListOfString.cs" />
     <Compile Include="List in C#\06 - AggregateListWithLINQ.cs" />
@@ -66,5 +70,6 @@
   <ItemGroup>
     <None Include="App.config" />
   </ItemGroup>
+  <ItemGroup />
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
