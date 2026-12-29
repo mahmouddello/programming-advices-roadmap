@@ -33,7 +33,7 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <PropertyGroup>
-    <StartupObject>_02___Collections.Dictionary._04_AdvancedLINQ_WithDictionary</StartupObject>
+    <StartupObject>_02___Collections.Exercises.Exercise_D8</StartupObject>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="System" />
@@ -50,6 +50,14 @@
     <Compile Include="Dictionary\02_TryGetValueDectionary.cs" />
     <Compile Include="Dictionary\03_DictionaryOperationsWithLINQ.cs" />
     <Compile Include="Dictionary\04_AdvancedLINQ_WithDictionary.cs" />
+    <Compile Include="Exercises\Exercise_D1.cs" />
+    <Compile Include="Exercises\Exercise_D2.cs" />
+    <Compile Include="Exercises\Exercise_D3.cs" />
+    <Compile Include="Exercises\Exercise_D4.cs" />
+    <Compile Include="Exercises\Exercise_D5.cs" />
+    <Compile Include="Exercises\Exercise_D6.cs" />
+    <Compile Include="Exercises\Exercise_D7.cs" />
+    <Compile Include="Exercises\Exercise_D8.cs" />
     <Compile Include="Hashtable\01 - WorkingWithHashtable.cs" />
     <Compile Include="List in C#\10 - Contains_Exists_Find_FindAll_Any_WithListOfString.cs" />
     <Compile Include="List in C#\06 - AggregateListWithLINQ.cs" />
