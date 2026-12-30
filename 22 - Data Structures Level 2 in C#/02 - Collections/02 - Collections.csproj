@@ -33,7 +33,7 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <PropertyGroup>
-    <StartupObject>_02___Collections.Exercises.Exercise_D8</StartupObject>
+    <StartupObject>_02___Collections.HashSet._11___Overlaps</StartupObject>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="System" />
@@ -58,6 +58,18 @@
     <Compile Include="Exercises\Exercise_D6.cs" />
     <Compile Include="Exercises\Exercise_D7.cs" />
     <Compile Include="Exercises\Exercise_D8.cs" />
+    <Compile Include="HashSet\01 - WorkingWithHashSet.cs" />
+    <Compile Include="HashSet\02 - HashSet_Operations.cs" />
+    <Compile Include="HashSet\03 - HashSetWithLINQ.cs" />
+    <Compile Include="CollectionsExtensions.cs" />
+    <Compile Include="HashSet\04 - UnionOperationHashSet.cs" />
+    <Compile Include="HashSet\05 - IntersectionOperationHashSet.cs" />
+    <Compile Include="HashSet\06 - DifferenceOperationHashSet.cs" />
+    <Compile Include="HashSet\07 - SymmetricDifferenceOperation.cs" />
+    <Compile Include="HashSet\08 - SetEqualsWithHashSet.cs" />
+    <Compile Include="HashSet\09 - IsSubsetOf.cs" />
+    <Compile Include="HashSet\10 - IsSuperSet.cs" />
+    <Compile Include="HashSet\11 - Overlaps.cs" />
     <Compile Include="Hashtable\01 - WorkingWithHashtable.cs" />
     <Compile Include="List in C#\10 - Contains_Exists_Find_FindAll_Any_WithListOfString.cs" />
     <Compile Include="List in C#\06 - AggregateListWithLINQ.cs" />
