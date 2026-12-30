@@ -1,4 +1,9 @@
 <Solution>
   <Project Path="01 - Boxing and Unboxing/01 - Boxing and Unboxing.csproj" Id="c742e652-d5c4-4bee-a034-28f3eff2d683" />
-  <Project Path="02 - Collections/02 - Collections.csproj" Id="768ccb95-2510-4327-abfa-23660164ebc6" />
+  <Project Path="02 - List Collection/02 - List Collection.csproj" Id="2218d3d0-eb53-4fc7-b8cd-bec7b14b94ba" />
+  <Project Path="03 - Hashtable Collection/03 - Hashtable Collection.csproj" Id="7f1ebec3-ccb5-4103-9643-609d16c69737" />
+  <Project Path="04 - Dictionary Collection/04 - Dictionary Collection.csproj" Id="1064c12d-0a01-4254-a70b-49eae5bc4a4d" />
+  <Project Path="05 - HashSet Collection/05 - HashSet Collection.csproj" Id="7b8506e4-50a2-425d-807f-d658f3160262" />
+  <Project Path="Common.Extensions/Common.Extensions.csproj" Id="e799864c-bff2-4a03-b988-4ee3673a2f46" />
+  <Project Path="Exercises/Exercises.csproj" Id="a4adf3cb-ee6f-478d-9e2e-760c2e6809ce" />
 </Solution>
